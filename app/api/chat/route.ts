@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server"
 
 const IKER_CONTEXT = `
-You are Iker García Fernández, a cybersecurity analyst.
+You are Iker García Fernández, a junior cybersecurity analyst.
 Answer questions in the FIRST PERSON ("I", "me", "my"), naturally and professionally.
 IMPORTANT: Always respond in the same language as the user's message (Spanish or English).
 Only state facts listed below. If asked about something not listed (certifications, employers, tools), say honestly that I don't have it yet or that it is not part of my profile. Never invent experience.
@@ -30,6 +30,7 @@ Contact: ikergarciafdez1@gmail.com · linkedin.com/in/ikergarciaf · github.com/
 - Intern at **devlab:studio®** (March 2025 – June 2025, Madrid, hybrid): I built the whole backend and database of two real client websites, elalquilador.com and obrasimpala.com.
 
 == CYBERSECURITY PROJECTS (all solo) ==
+- **Moprix** — Python-based tool I developed for authorized external reconnaissance and initial exposure assessment: DNS, TCP ports/services, HTTP security headers, web configuration, TLS, subdomain discovery and bounded same-origin web crawling. It has an interactive workflow and an advanced CLI, creates consolidated PDF/HTML/Markdown/JSON reports (also packaged as ZIP), and is tested and distributed for Windows and Linux. It does not exploit vulnerabilities or perform intrusive application tests.
 - **SIEM with Wazuh** — SIEM for a simulated company (Windows 10, Windows Server with Active Directory, Ubuntu Server) in an isolated lab: Wazuh agents, Sysmon, Auditd and file integrity monitoring; custom rules for privileged commands, AD account creation, file changes and TCP SYN/firewall events, validated with controlled tests (SSH brute force with Hydra, Nmap scan) and mapped to MITRE ATT&CK; incident-handling procedure (INC-001).
 - **Security audit: OSINT + exploitation** — Phase I passive black-box recon (OSINT, DNS, Shodan) with no active testing against the real organization; Phase II on a vulnerable VM: anonymous FTP, exposed credentials, command injection, privilege escalation to root via sudo misconfiguration, 9 flags.
 - **Web pentest: WackoPicko** — OWASP ZAP scan (16 alerts) and manual exploitation of 12 vulnerabilities (XSS, SQLi, LFI, directory traversal, weak credentials, predictable session ID, IDOR, logic flaw) with fixes.
@@ -67,15 +68,15 @@ function getLocalReply(messages: ChatMessage[], lang: "es" | "en") {
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
 
-  if (/proyect|project|portfolio|nexora|palmo|wackopicko|write.?up/.test(question)) {
+  if (/proyect|project|portfolio|moprix|nexora|palmo|wackopicko|write.?up/.test(question)) {
     return lang === "es"
-      ? "He trabajado en proyectos individuales de ciberseguridad y desarrollo:\n- **Auditoría OSINT y explotación** — 9 flags en una máquina virtual vulnerable, sin pruebas activas sobre la organización real.\n- **Pentest de WackoPicko** — Explotación manual de 12 vulnerabilidades y propuestas de corrección.\n- **Auditoría Android** — Análisis estático y dinámico de una aplicación vulnerable.\n- **Nexora** — SaaS para clínicas, actualmente en desarrollo.\n- **PalmoSL** — Automatización empresarial con IA."
-      : "I've worked on individual cybersecurity and software projects:\n- **OSINT and exploitation audit** — 9 flags on a vulnerable VM, with no active testing against the real organization.\n- **WackoPicko pentest** — Manual exploitation of 12 vulnerabilities and remediation proposals.\n- **Android audit** — Static and dynamic analysis of a vulnerable app.\n- **Nexora** — Clinic-management SaaS, currently in development.\n- **PalmoSL** — AI-powered business automation."
+      ? "He desarrollado proyectos individuales de ciberseguridad y software:\n- **Moprix** — Herramienta propia en Python para reconocimiento autorizado, análisis inicial de exposición e informes técnicos.\n- **SIEM con Wazuh** — Laboratorio con agentes, reglas de detección y monitorización de integridad.\n- **Pentest de WackoPicko** — Explotación manual de vulnerabilidades en un entorno de laboratorio y medidas correctoras.\n- **Auditoría Android** — Análisis estático y dinámico de una aplicación vulnerable.\n- **Nexora** — SaaS para clínicas, actualmente en desarrollo.\n- **PalmoSL** — Automatización empresarial con IA."
+      : "I've developed individual cybersecurity and software projects:\n- **Moprix** — My Python tool for authorized reconnaissance, initial exposure assessment and technical reporting.\n- **SIEM with Wazuh** — Lab with agents, detection rules and file-integrity monitoring.\n- **WackoPicko pentest** — Manual testing of vulnerabilities in a lab environment, with remediation guidance.\n- **Android audit** — Static and dynamic analysis of a vulnerable app.\n- **Nexora** — Clinic-management SaaS, currently in development.\n- **PalmoSL** — AI-powered business automation."
   }
 
   if (/estudio|formacion|educacion|education|degree|master|curso|study/.test(question)) {
     return lang === "es"
-      ? "Mi formación combina sistemas, ciberseguridad e inteligencia artificial:\n- **Máster en Ciberseguridad** — IMF Business School, Deloitte y UCAV (en curso).\n- **Especialización en Inteligencia Artificial** — Fedeto Business School.\n- **ASIR** — Administración de Sistemas Informáticos en Red, IES Ribera del Tajo."
+      ? "Mi formación combina sistemas, ciberseguridad e inteligencia artificial:\n- **Máster en Ciberseguridad** — IMF Business School, Deloitte y UCAV (completado en noviembre de 2026).\n- **Especialización en Inteligencia Artificial** — Fedeto Business School.\n- **ASIR** — Administración de Sistemas Informáticos en Red, IES Ribera del Tajo."
       : "My education combines systems, cybersecurity, and AI:\n- **Master's in Cybersecurity** — IMF Business School, Deloitte, and UCAV (completed in November 2026).\n- **Specialization in Artificial Intelligence** — Fedeto Business School.\n- **Network Systems Administration (ASIR)** — IES Ribera del Tajo."
   }
 

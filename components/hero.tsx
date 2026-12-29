@@ -104,7 +104,7 @@ export default function Hero() {
               Iker García
             </h1>
             <h2 className="text-2xl md:text-4xl font-extrabold text-slate-400 mb-8 glow-cyan">
-              {t("Cybersecurity Analyst", "Cybersecurity Analyst")}
+              {t("Junior Cybersecurity Analyst", "Analista Junior de Ciberseguridad")}
             </h2>
 
             <p className="text-base text-slate-400 leading-relaxed max-w-lg mb-10">
@@ -113,8 +113,8 @@ export default function Hero() {
                 {t("Cybersecurity Analyst", "Ciberseguridad")}
               </span>
               {t(
-                " focused on offensive security, penetration testing and web and mobile application security. I document findings and remediation measures, and I bring applied AI and full-stack development to the table.",
-                " especializado en seguridad ofensiva, pentesting y seguridad de aplicaciones web y móviles. Documento hallazgos y medidas de mitigación, y aporto IA aplicada y desarrollo full stack."
+                " focused on offensive security, web and mobile application security, and building practical security tools. I also work with SIEM labs and document findings with clear remediation guidance.",
+                " con interés en seguridad ofensiva y de aplicaciones web y móviles, y en el desarrollo de herramientas prácticas de seguridad. También trabajo con laboratorios SIEM y documento hallazgos junto con medidas de mitigación claras."
               )}
             </p>
 
