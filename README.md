@@ -25,6 +25,7 @@ El sitio está construido con las últimas tecnologías del ecosistema web para 
 
 ## 📂 Proyectos Destacados
 
+* **Moprix:** herramienta propia en Python para reconocimiento de seguridad autorizado y evaluación inicial de exposición. Incluye análisis DNS, puertos TCP, cabeceras HTTP, configuración web, TLS, subdominios y rastreo web acotado; CLI interactiva y avanzada; informes PDF, HTML, Markdown y JSON, empaquetados también en ZIP. Distribución para Windows y Linux, con pruebas automatizadas. No realiza explotación ni pruebas intrusivas.
 * **SIEM con Wazuh:** laboratorio con Windows, Active Directory y Ubuntu; agentes, Sysmon, Auditd, FIM y reglas de detección mapeadas a MITRE ATT&CK.
 * **Auditoría de Seguridad (OSINT + explotación):** reconocimiento caja negra y explotación en máquina vulnerable (FTP anónimo, command injection, escalada a root) — 9 flags.
 * **Pentest Web WackoPicko:** OWASP ZAP + 12 vulnerabilidades explotadas manualmente (XSS, SQLi, LFI, IDOR, logic flaw...) con medidas de prevención.
@@ -35,7 +36,7 @@ El sitio está construido con las últimas tecnologías del ecosistema web para 
 ## 🎓 Formación Continua
 
 * **Máster en Ciberseguridad:** IMF Business School × Deloitte × UCAV (Completado).
-* **Especialización en IA:** Fedeto Business School (En curso).
+* **Especialización en IA:** Fedeto Business School (Completada).
 * **ASIR:** Administración de Sistemas Informáticos en Red.
 
 ---
