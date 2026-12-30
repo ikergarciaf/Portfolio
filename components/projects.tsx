@@ -10,7 +10,6 @@ import {
   Globe,
   Smartphone,
   Stethoscope,
-  Bot,
   Terminal,
 } from "lucide-react"
 import type { LucideIcon } from "lucide-react"
@@ -29,18 +28,18 @@ interface Project {
 const PROJECTS: Project[] = [
   {
     Icon: Terminal,
-    category: { en: "Cybersecurity · Python tool", es: "Ciberseguridad · Herramienta Python" },
+    category: { en: "Cybersecurity", es: "Ciberseguridad" },
     title: { en: "Moprix: Security Reconnaissance Toolkit", es: "Moprix: Herramienta de Reconocimiento de Seguridad" },
     description: {
-      en: "A Python tool I developed for authorized external reconnaissance and initial exposure assessment. It checks DNS, TCP ports and services, HTTP security headers, web configuration, TLS, subdomains and a bounded same-origin web surface. It offers an interactive workflow and an advanced CLI, with consolidated PDF, HTML, Markdown and JSON reports. Distributed for Windows and Linux, with automated tests. It does not exploit vulnerabilities or run intrusive application tests.",
-      es: "Herramienta propia desarrollada en Python para reconocimiento externo autorizado y evaluación inicial de la superficie de exposición. Comprueba DNS, puertos y servicios TCP, cabeceras HTTP, configuración web, TLS, subdominios y una superficie web acotada del mismo origen. Incluye un flujo interactivo y una CLI avanzada, con informes consolidados en PDF, HTML, Markdown y JSON. Se distribuye para Windows y Linux y cuenta con pruebas automatizadas. No explota vulnerabilidades ni realiza pruebas intrusivas sobre aplicaciones.",
+      en: "A Python tool I developed for authorized external reconnaissance and initial exposure assessment. It checks DNS, TCP ports and services, HTTP security headers, web configuration, TLS, subdomains and a bounded same-origin web surface. It includes an interactive workflow, an advanced CLI and consolidated PDF, HTML, Markdown and JSON reports. Available for Windows and Linux, with automated tests. It does not exploit vulnerabilities or perform intrusive application tests.",
+      es: "Herramienta propia en Python para reconocimiento externo autorizado y evaluación inicial de la superficie de exposición. Comprueba DNS, puertos y servicios TCP, cabeceras HTTP, configuración web, TLS, subdominios y una superficie web acotada del mismo origen. Incluye un flujo interactivo, una CLI avanzada e informes consolidados en PDF, HTML, Markdown y JSON. Disponible para Windows y Linux, con pruebas automatizadas. No explota vulnerabilidades ni realiza pruebas intrusivas sobre aplicaciones.",
     },
     tech: ["Python", "CLI", "DNS", "TCP", "HTTP", "TLS", "ReportLab", "pytest"],
     link: { href: "https://github.com/ikergarciaf/moprix", label: "GitHub", kind: "github" },
   },
   {
     Icon: Activity,
-    category: { en: "Cybersecurity · SIEM", es: "Ciberseguridad · SIEM" },
+    category: { en: "Cybersecurity", es: "Ciberseguridad" },
     title: { en: "SIEM with Wazuh", es: "SIEM con Wazuh" },
     description: {
       en: "Design and implementation of a SIEM for a simulated company (Windows 10, Windows Server with Active Directory, Ubuntu Server): Wazuh, agents, Sysmon, Auditd and FIM. Custom rules for privileged commands, AD account creation, file changes and TCP SYN/firewall activity, validated with controlled tests (Hydra, Nmap) and mapped to MITRE ATT&CK.",
@@ -96,17 +95,7 @@ const PROJECTS: Project[] = [
     tech: ["React 19", "TypeScript", "Express", "Prisma", "PostgreSQL", "Stripe", "Docker"],
     link: { href: "https://github.com/ikergarciaf/Nexora", label: "GitHub", kind: "github" },
   },
-  {
-    Icon: Bot,
-    category: { en: "Development · AI", es: "Desarrollo · IA" },
-    title: { en: "PalmoSL: AI Business Automation", es: "PalmoSL: Automatización Empresarial con IA" },
-    description: {
-      en: "System for Palmo Suministro Integral that automates email handling (AI classification and replies) and forecasts stock with purchase alerts. Built with AI tools as part of the AI specialization course.",
-      es: "Sistema para Palmo Suministro Integral que automatiza la atención de emails (clasificación y respuesta con IA) y predice el stock con alertas de compra. Desarrollado con herramientas de IA dentro del curso de especialización.",
-    },
-    tech: ["Python", "FastAPI", "React", "TypeScript", "Google Sheets"],
-    link: { href: "https://github.com/ikergarciaf/PalmoSL", label: "GitHub", kind: "github" },
-  },
+
 ]
 
 const linkClass =
